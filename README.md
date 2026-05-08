@@ -2,6 +2,12 @@
 
 Fact-Check Truth Layer is a PDF claim-verification app. The frontend extracts text from an uploaded PDF in the browser, sends the extracted document text to an n8n webhook, and displays claim-by-claim verification results with confidence, corrections, sources, and an overall accuracy summary.
 
+## Live Demo
+
+Try the deployed app here:
+
+https://cog-culture-assessment.vercel.app/
+
 ## Screenshots
 
 ![Homepage](Screenshots/homepage.jpeg)
